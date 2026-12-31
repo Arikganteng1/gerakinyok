@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GerakIn — Buat animasi di browser</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a class="logo" href="#">GerakIn</a><nav><a href="#studio">Studio</a><a href="#fitur">Fitur</a><a href="#harga">Harga</a><a href="#kontak">Kontak</a></nav></header>
+<main>
+<section id="studio">
+  <h1>Ceritamu, bergerak.</h1>
+  <p>Coba studio 2D mini di bawah, langsung tanpa daftar.</p>
+  <canvas id="panggung" width="640" height="400" aria-label="Panggung animasi"></canvas>
+  <div class="alat">
+    <label>Gerakan <select id="gerak"><option value="lambai">Melambai</option><option value="jalan">Berjalan</option><option value="lompat">Melompat</option></select></label>
+    <label>Kepala <select id="kepala"><option value="peci">Peci</option><option value="hijab">Hijab</option><option value="polos">Polos</option></select></label>
+    <label>Warna baju <input type="color" id="baju" value="#1f9d8a"></label>
+    <label>Ucapan <input id="ucapan" maxlength="30" value="Halo, teman!"></label>
+    <button id="rekam">Rekam video 4 detik</button>
+  </div>
+  <p id="status" role="status"></p>
+</section>
+<section id="fitur">
+  <h2>Fitur</h2>
+  <ul>
+    <li><b>Studio 2D</b> Karakter, gerakan, dan balon kata. Versi mini sudah bisa dicoba.</li>
+    <li><b>Studio 3D</b> Atur karakter dan kamera. Segera hadir.</li>
+    <li><b>Suara dan subtitle</b> Mulut mengikuti voiceover. Segera hadir.</li>
+  </ul>
+</section>
+<section id="harga">
+  <h2>Rencana harga</h2>
+  <ul>
+    <li><b>Gratis</b> Ekspor dasar.</li>
+    <li><b>Pro, Rp49.000 per bulan</b> Resolusi 1080p dan aset premium. Belum dibuka.</li>
+  </ul>
+</section>
+<section id="kontak">
+  <h2>Kontak developer</h2>
+  <p><a href="mailto:arikstor999@gmail.com">arikstor999@gmail.com</a></p>
+</section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
